@@ -1,7 +1,3 @@
-
-
-# Free Monad
-
 > Free monads let you decompose any impure program into a pure representation of its behavior and a minimal impure interpreter.
 Source: [Purify code using free monads](http://www.haskellforall.com/2012/07/purify-code-using-free-monads.html)
 
