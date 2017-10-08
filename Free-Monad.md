@@ -1,0 +1,1 @@
+* [Free Me — Exploring the Free Data Type](https://medium.com/@fintan.halpenny/free-me-exploring-the-free-data-type-c863499a82f8)
