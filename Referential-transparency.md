@@ -1,0 +1,1 @@
+https://wiki.haskell.org/Referential_transparency
