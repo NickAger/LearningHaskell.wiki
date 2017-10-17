@@ -1,0 +1,5 @@
+* [Review: Bananas, Lenses, Envelopes and Barbed Wire](http://reasonablypolymorphic.com/blog/recursion-schemes)
+* Adventures in Uncertainty - [An Introduction to Recursion Schemes](http://blog.sumtypeofway.com/an-introduction-to-recursion-schemes/)
+* Adventures in Uncertainty - [Recursion Schemes, Part II: A Mob of Morphisms](http://blog.sumtypeofway.com/recursion-schemes-part-2/)
+* Adventures in Uncertainty - [Recursion Schemes, Part III: Folds in Context](http://blog.sumtypeofway.com/recursion-schemes-part-iii-folds-in-context/)
+* Adventures in Uncertainty - [Recursion Schemes, Part IV: Time is of the Essence](http://blog.sumtypeofway.com/recursion-schemes-part-iv-time-is-of-the-essence/)
