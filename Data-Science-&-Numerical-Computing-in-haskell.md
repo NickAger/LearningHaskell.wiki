@@ -5,6 +5,7 @@
 * [Haskell and data science](https://news.ycombinator.com/item?id=8619258) on hacker news
 * [Reflecting on Haskell in 2016](http://www.stephendiehl.com/posts/haskell_2016.html) section "Numerical Programming"
 * [Redit - what are haskell alternatives to Pandas/Numpy](https://www.reddit.com/r/haskell/comments/2dd2um/what_are_some_haskell_alternatives_to_pandasnumpy/)
+* [Haskell Exchange 2017 - Data Science in Haskell: Solutions and Challenges](https://skillsmatter.com/conferences/8522-haskell-exchange-2017#program)
 
 
 * [From Python - Pandas cheat sheet](https://www.datacamp.com/community/blog/python-pandas-cheat-sheet) 
