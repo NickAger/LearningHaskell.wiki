@@ -8,6 +8,8 @@
 * [Haskell Exchange 2017 - Data Science in Haskell: Solutions and Challenges](https://skillsmatter.com/conferences/8522-haskell-exchange-2017#program)
 * [Haskell Exchange 2016 - Neural Nets with Automatic Differentiation](https://skillsmatter.com/skillscasts/8720-neural-nets-with-automatic-differentiation)
 
+![](https://github.com/NickAger/LearningHaskell/raw/master/images-for-wiki/Screen%20Shot%202018-06-06%20at%2007.07.06.png)
+
 ## Python
 
 * [From Python - Pandas cheat sheet](https://www.datacamp.com/community/blog/python-pandas-cheat-sheet) 
