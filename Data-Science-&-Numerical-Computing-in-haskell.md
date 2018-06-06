@@ -11,6 +11,3 @@
 ## Python
 
 * [From Python - Pandas cheat sheet](https://www.datacamp.com/community/blog/python-pandas-cheat-sheet) 
-
-
-Data Science & Numerical Computing
