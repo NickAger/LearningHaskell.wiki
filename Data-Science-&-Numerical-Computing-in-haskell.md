@@ -1,5 +1,5 @@
 * [Beautiful Aggregations with Haskell](http://tech.frontrowed.com/2017/09/22/aggregations/)
-* [Reflecting on Haskell in 2017](http://www.stephendiehl.com/posts/haskell_2018.html search for "Data Science & Numerical Computing")
+* [Reflecting on Haskell in 2017](http://www.stephendiehl.com/posts/haskell_2018.html) search for "Data Science & Numerical Computing"
 * [Data Frames for Haskell](https://github.com/acowley/Frames) - "User-friendly, type safe, runtime efficient tooling for working with tabular data deserialized from comma-separated values (CSV) files. The type of each row of data is inferred from data, which can then be streamed from disk, or worked with in memory."
 * [frames tutorial](https://acowley.github.io/Frames/)
 * [Haskell and data science](https://news.ycombinator.com/item?id=8619258) on hacker news
