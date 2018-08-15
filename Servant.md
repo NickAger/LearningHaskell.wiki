@@ -1,1 +1,5 @@
+
+* [Implementing a minimal version of haskell-servant](http://www.well-typed.com/blog/2015/11/implementing-a-minimal-version-of-haskell-servant/) - "...I thought it might be useful to develop and present the code of “TinyServant”, which is not exactly tiny, but still small compared to the full Servant code base, strips away a lot of duplication and unessential extras, but is still complete enough so that we can observe how Servant works"
+* [Servant tutorial](http://haskell-servant.readthedocs.io/en/stable/tutorial/index.html)
+* http://www.well-typed.com/blog/2015/12/dependently-typed-servers/
 * http://www.parsonsmatt.org/2018/03/14/servant_route_smooshing.html
