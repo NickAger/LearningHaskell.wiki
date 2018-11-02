@@ -5,6 +5,7 @@
 * http://www.well-typed.com/blog/2015/12/dependently-typed-servers/
 * http://www.parsonsmatt.org/2018/03/14/servant_route_smooshing.html
 * [Servant AWS API Gateway](https://github.com/nsluss/servant-api-gateway) - "This is currently a very rough cut and not usable for anything other than proof of concept."
+* http://editor.swagger.io/ - select "Generate Client" -> "haskell-http-client"
 
 ### See also
 * [Type level programming](https://github.com/NickAger/LearningHaskell/wiki/Type-level-programming) wiki page.
